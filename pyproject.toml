@@ -1,0 +1,20 @@
+[project]
+name = "cadquery-handbook"
+version = "0.1.0"
+description = "An example-driven handbook for learning CadQuery."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+# This repo is primarily documentation + scripts, not a packaged library.
+# Keeping dependencies empty avoids forcing a specific CadQuery install method.
+dependencies = []
+
+[project.optional-dependencies]
+# Add your preferred toolchain here.
+dev = [
+  "ruff>=0.6",
+]
+
+[tool.ruff]
+line-length = 100
